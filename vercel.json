@@ -1,0 +1,13 @@
+{
+  "builds": [
+    {
+      "uses": "vercel-next",
+      "src": "frontend",
+      "config": { "output": "export" }
+    }
+  ],
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/frontend/$1" }
+  ]
+}
