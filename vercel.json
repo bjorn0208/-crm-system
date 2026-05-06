@@ -1,13 +1,14 @@
 {
   "builds": [
     {
-      "uses": "vercel-next",
       "src": "frontend",
-      "config": { "output": "export" }
+      "use": "@vercel/static"
     }
   ],
   "routes": [
-    { "handle": "filesystem" },
-    { "src": "/(.*)", "dest": "/frontend/$1" }
+    {
+      "src": "/(.*)",
+      "dest": "frontend/index.html"
+    }
   ]
 }
